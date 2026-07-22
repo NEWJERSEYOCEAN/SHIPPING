@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NJOS Group — Global Ocean Shipping & Port Agency" />
+  <title>NJOS Group | Global Ocean Shipping</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="deepSpaceCanvas" aria-hidden="true"></canvas>
+  <div class="space-nebula" aria-hidden="true"></div>
+  <div id="intro" class="intro-screen">
+    <div class="intro-stars"></div>
+    <div class="intro-content">
+      <div class="brand-mark large" aria-hidden="true">⚓</div>
+      <p class="eyebrow">NEW JERSEY OCEAN SHIPPING</p>
+      <h1>NJOS GROUP</h1>
+      <p class="intro-copy" data-i18n="introCopy">
+        Connecting global trade through Newark, New Jersey.
+      </p>
+      <button id="enterSite" class="gold-button" type="button" data-i18n="enterSite">
+        Enter Official Website
+      </button>
+    </div>
+  </div>
+
+  <div id="site" class="site-shell is-hidden">
+    <header class="site-header">
+      <button class="brand" id="brandHome" type="button" aria-label="Return to home">
+        <span class="brand-mark">⚓</span>
+        <span>
+          <strong>NJOS GROUP</strong>
+          <small>NEW JERSEY OCEAN SHIPPING</small>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <button type="button" data-view="about" data-i18n="navAbout">About Us</button>
+        <button type="button" data-view="services" data-i18n="navServices">Services</button>
+        <button type="button" data-view="network" data-i18n="navNetwork">Global Network</button>
+        <button type="button" data-view="team" data-i18n="navTeam">Management Team</button>
+        <button type="button" data-view="news" data-i18n="navNews">News</button>
+        <button type="button" data-view="contact" data-i18n="navContact">Contact</button>
+      </nav>
+
+      <div class="header-actions">
+        <label class="language-control">
+          <span aria-hidden="true">◎</span>
+          <select id="languageSelect" class="notranslate" translate="no" aria-label="Language">
+            <option value="en">English</option>
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="th">ภาษาไทย</option>
+            <option value="km">ភាសាខ្មែរ</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="pt">Português</option>
+          </select>
+        </label>
+        <button class="quote-button" type="button" data-view="contact" data-i18n="onlineQuote">Online Quote</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="homeView" class="view is-active">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="heroEyebrow">AMERICAS · ASIA · MIDDLE EAST · GLOBAL CONNECTIONS</p>
+            <h2>
+              <span data-i18n="heroLine1">Connecting Global Trade</span>
+              <em data-i18n="heroLine2">Creating Logistics Value</em>
+            </h2>
+            <p class="hero-description" data-i18n="heroDescription">
+              Headquartered in Newark, New Jersey, we connect Asia, the Middle East,
+              Europe and the Americas with secure and efficient ocean shipping and supply-chain solutions.
+            </p>
+            <div class="hero-cta">
+              <button class="gold-button" type="button" data-view="services" data-i18n="exploreServices">Explore Services</button>
+              <button class="outline-button" type="button" data-view="contact" data-i18n="businessCooperation">Business Cooperation</button>
+            </div>
+
+            <div class="metrics">
+              <article><span class="metric-icon">⚓</span><strong>20+</strong><small data-i18n="metricPorts">Partner Ports</small></article>
+              <article><span class="metric-icon">◎</span><strong>50+</strong><small data-i18n="metricCountries">Countries & Regions</small></article>
+              <article><span class="metric-icon">♙</span><strong>100+</strong><small data-i18n="metricPartners">Professional Partners</small></article>
+              <article><span class="metric-icon">◷</span><strong>24/7</strong><small data-i18n="metricSupport">Operations Support</small></article>
+            </div>
+          </div>
+
+          <div class="globe-stage" id="globeStage" aria-label="Interactive 3D globe showing routes from Newark">
+            <canvas id="globeCanvas"></canvas>
+            <div class="globe-label newark">
+              <strong>NEWARK</strong>
+              <span>NEW JERSEY, USA</span>
+            </div>
+            <div class="globe-hint" data-i18n="globeHint">Move your cursor to explore the 3D depth</div>
+          </div>
+
+          <aside class="quick-tools" aria-label="Quick tools">
+            <button type="button" data-view="network"><span>⌖</span><small data-i18n="routeTracking">Route Tracking</small></button>
+            <button type="button" data-view="network"><span>▣</span><small data-i18n="portSearch">Port Search</small></button>
+            <button type="button" data-view="services"><span>◴</span><small data-i18n="scheduleSearch">Schedule Search</small></button>
+            <button type="button" data-view="contact"><span>◌</span><small data-i18n="onlineConsulting">Online Consulting</small></button>
+          </aside>
+        </div>
+
+        <section class="primary-cards">
+          <button class="primary-card" type="button" data-view="about">
+            <span class="card-number">01</span><span class="line-icon">▥</span>
+            <strong data-i18n="navAbout">About Us</strong>
+            <small data-i18n="cardAbout">Company profile and development</small><b>→</b>
+          </button>
+          <button class="primary-card" type="button" data-view="services">
+            <span class="card-number">02</span><span class="line-icon">⚓</span>
+            <strong data-i18n="navServices">Services</strong>
+            <small data-i18n="cardServices">Ocean freight and supply-chain solutions</small><b>→</b>
+          </button>
+          <button class="primary-card" type="button" data-view="network">
+            <span class="card-number">03</span><span class="line-icon">◎</span>
+            <strong data-i18n="navNetwork">Global Network</strong>
+            <small data-i18n="cardNetwork">Global ports and shipping routes</small><b>→</b>
+          </button>
+          <button class="primary-card" type="button" data-view="team">
+            <span class="card-number">04</span><span class="line-icon">♙</span>
+            <strong data-i18n="navTeam">Management Team</strong>
+            <small data-i18n="cardTeam">Executive leadership</small><b>→</b>
+          </button>
+          <button class="primary-card" type="button" data-view="contact">
+            <span class="card-number">05</span><span class="line-icon">☎</span>
+            <strong data-i18n="navContact">Contact</strong>
+            <small data-i18n="cardContact">Business inquiries and contact details</small><b>→</b>
+          </button>
+        </section>
+
+        <section class="detail-grid">
+          <article class="detail-panel">
+            <h3 data-i18n="navAbout">About Us</h3>
+            <div class="mini-links">
+              <button data-detail="company-profile">▥ <span data-i18n="companyProfile">Company Profile</span></button>
+              <button data-detail="history">▣ <span data-i18n="history">Development History</span></button>
+              <button data-detail="culture">♧ <span data-i18n="culture">Corporate Culture</span></button>
+              <button data-detail="honors">✺ <span data-i18n="honors">Qualifications</span></button>
+              <button data-detail="responsibility">♡ <span data-i18n="responsibility">Social Responsibility</span></button>
+            </div>
+          </article>
+
+          <article class="detail-panel">
+            <h3 data-i18n="navServices">Services</h3>
+            <div class="mini-links">
+              <button data-detail="ocean-freight">⚓ <span data-i18n="oceanFreight">Ocean Freight</span></button>
+              <button data-detail="fcl">▤ <span data-i18n="fcl">FCL Shipping</span></button>
+              <button data-detail="lcl">◇ <span data-i18n="lcl">LCL Consolidation</span></button>
+              <button data-detail="port-agency">⚓ <span data-i18n="portAgency">Port Agency</span></button>
+              <button data-detail="customs">▧ <span data-i18n="customs">Customs Clearance</span></button>
+              <button data-detail="warehousing">⌂ <span data-i18n="warehousing">Warehousing</span></button>
+              <button data-detail="door-to-door">▱ <span data-i18n="doorToDoor">Door-to-Door</span></button>
+              <button data-detail="cold-chain">❄ <span data-i18n="coldChain">Cold Chain</span></button>
+              <button data-detail="project-cargo">⌁ <span data-i18n="projectCargo">Project Cargo</span></button>
+            </div>
+          </article>
+
+          <article class="detail-panel">
+            <h3 data-i18n="navNetwork">Global Network</h3>
+            <div class="mini-links">
+              <button data-detail="global-ports">⚓ <span data-i18n="globalPorts">Global Ports</span></button>
+              <button data-detail="shipping-routes">⌁ <span data-i18n="shippingRoutes">Shipping Routes</span></button>
+              <button data-detail="partners">♧ <span data-i18n="partners">Partners</span></button>
+              <button data-detail="route-map">▱ <span data-i18n="routeMap">Route Map</span></button>
+              <button data-detail="key-markets">⚑ <span data-i18n="keyMarkets">Key Markets</span></button>
+            </div>
+          </article>
+
+          <article class="detail-panel">
+            <h3 data-i18n="navContact">Contact</h3>
+            <div class="mini-links">
+              <button data-detail="contact-details">☎ <span data-i18n="contactDetails">Contact Details</span></button>
+              <button data-detail="message">✉ <span data-i18n="message">Online Message</span></button>
+              <button data-detail="faq">? <span data-i18n="faq">FAQ</span></button>
+              <button data-detail="careers">♙ <span data-i18n="careers">Join Us</span></button>
+            </div>
+          </article>
+        </section>
+      </section>
+
+      <section id="contentView" class="view">
+        <button id="backHome" class="back-button" type="button">← <span data-i18n="backHome">Back to Home</span></button>
+        <div id="contentMount"></div>
+      </section>
+
+      <section id="nestedView" class="view">
+        <div class="nested-toolbar">
+          <button id="nestedBack" class="back-button" type="button">← <span id="nestedBackLabel">Back</span></button>
+          <span class="nested-breadcrumb" id="nestedBreadcrumb">NJOS GROUP</span>
+        </div>
+        <div id="nestedMount"></div>
+      </section>
+
+      <section id="deepView" class="view">
+        <div class="nested-toolbar">
+          <button id="deepBack" class="back-button" type="button">← <span id="deepBackLabel">Back</span></button>
+          <span class="nested-breadcrumb" id="deepBreadcrumb">NJOS GROUP</span>
+        </div>
+        <div id="deepMount"></div>
+      </section>
+    </main>
+
+    <footer>
+      <span data-i18n="copyright">© 2026 NJOS Group. All Rights Reserved.</span>
+      <div><a href="#" data-i18n="privacy">Privacy</a><a href="#" data-i18n="terms">Terms</a><a href="#" data-i18n="sitemap">Sitemap</a></div>
+    </footer>
+  </div>
+
+  <dialog id="detailDialog">
+    <button class="dialog-close" type="button" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="./app.js"></script>
+
+</body>
+</html>
